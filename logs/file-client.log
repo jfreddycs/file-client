@@ -1,0 +1,21 @@
+2026-01-02 17:13:40 [main] INFO  c.s.f.FileClient2Application - Starting FileClient2Application using Java 17.0.17 with PID 17640 (C:\Users\fredd\Documents\projects\workspace-swift\files\file-client2\target\classes started by fredd in C:\Users\fredd\Documents\projects\workspace-swift\files\file-client2)
+2026-01-02 17:13:40 [main] INFO  c.s.f.FileClient2Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-02 17:13:41 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-01-02 17:13:41 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-02 17:13:41 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-01-02 17:13:41 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-02 17:13:41 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1152 ms
+2026-01-02 17:13:41 [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page template: index
+2026-01-02 17:13:41 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-01-02 17:13:41 [main] INFO  c.s.f.FileClient2Application - Started FileClient2Application in 2.604 seconds (process running for 3.719)
+2026-01-02 17:13:52 [http-nio-8081-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-02 17:13:52 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-02 17:13:52 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-01-02 17:14:27 [http-nio-8081-exec-3] INFO  c.s.f.c.FileUploadController - Uploading file: Book - Clean Architecture - Robert Cecil Martin.pdf (Size: 8449671 bytes)
+2026-01-02 17:14:27 [http-nio-8081-exec-3] INFO  c.s.fileclient2.service.FileService - File Book - Clean Architecture - Robert Cecil Martin.pdf needs to be zipped
+2026-01-02 17:14:28 [http-nio-8081-exec-3] INFO  c.s.fileclient2.service.FileService - Created zip file: Book - Clean Architecture - Robert Cecil Martin.zip for original file: Book - Clean Architecture - Robert Cecil Martin.pdf
+2026-01-02 17:14:28 [http-nio-8081-exec-3] INFO  c.s.fileclient2.service.FileService - Uploading zipped file: upload_2137096707727874800.zip (Original: Book - Clean Architecture - Robert Cecil Martin.pdf)
+2026-01-02 17:15:54 [http-nio-8081-exec-8] INFO  c.s.f.c.FileUploadController - Uploading file: package.json (Size: 7045 bytes)
+2026-01-02 17:15:54 [http-nio-8081-exec-8] INFO  c.s.fileclient2.service.FileService - Uploading allowed file: package.json
+2026-01-02 17:17:20 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-02 17:17:20 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete

@@ -1,0 +1,38 @@
+server:
+  port: 8081
+  servlet:
+    context-path: /
+  max-http-request-header-size: 16384
+
+spring:
+  application:
+    name: file-client
+  servlet:
+    multipart:
+      max-file-size: 2GB
+      max-request-size: 2GB
+      enabled: true
+  thymeleaf:
+    cache: false
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    encoding: UTF-8
+
+logging:
+  level:
+    com.example.client: DEBUG
+  file:
+    name: logs/file-client.log
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# Server configuration
+#server:
+#  url: http://localhost:8080/api/files
+#
+#client:
+#  upload:
+#    timeout: 300000 # 5 minutes timeout for large files
+#    chunk-size: 1048576 # 1MB chunks (for future implementation)
